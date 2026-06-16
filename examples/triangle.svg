@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10.00 -10.00 170.00 149.90">
+  <rect x="-10.00" y="-10.00" width="170.00" height="149.90" fill="white"/>
+  <line x1="0.00" y1="0.00" x2="150.00" y2="0.00" stroke="black" stroke-width="2"/>
+  <line x1="150.00" y1="0.00" x2="75.00" y2="129.90" stroke="black" stroke-width="2"/>
+  <line x1="75.00" y1="129.90" x2="-0.00" y2="0.00" stroke="black" stroke-width="2"/>
+</svg>
